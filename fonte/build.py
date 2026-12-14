@@ -27,7 +27,7 @@ DESCRICAO = ('Hipnoterapeuta clínica especialista em ansiedade no Méier, Rio d
 
 # ---------------- publicação ----------------
 DOMINIO = 'https://barbaramonteiro.vercel.app'   # troque pelo endereço final, sem barra no fim
-OG_VERSAO = 1                                     # aumente a cada troca da imagem de compartilhamento
+OG_VERSAO = 2                                     # aumente a cada troca da imagem de compartilhamento
 
 # ---------------- depoimentos ----------------
 # Sem depoimentos reais e autorizados, a seção não aparece. Formato: {'nome':..., 'tema':..., 'texto':...}

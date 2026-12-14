@@ -13,9 +13,10 @@ site/                     pronto para publicar (não editar à mão)
 fonte/
   template.html           layout, estilos, textos e efeitos
   build.py                dados da profissional e montagem do site
-  gerar_imagens.py        gera og-image.jpg e os ícones
+  gerar_imagens.py        gera og-image.jpg, as artes de compartilhamento e os ícones
   fotos/                  fotos originais
   img/                    fotos redimensionadas que entram no site
+compartilhamento/         artes para Instagram (story e feed) e status do WhatsApp
 vercel.json               publica a pasta site/ na Vercel, sem build
 ```
 

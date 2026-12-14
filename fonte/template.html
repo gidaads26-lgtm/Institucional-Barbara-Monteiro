@@ -409,16 +409,10 @@ p{margin:0}
   .faq-resp{padding-right:0}
   .caixa-duvida{flex-direction:column;align-items:stretch;text-align:center}
   .caixa-duvida .btn{width:100%}
-  .final-acoes{gap:.6rem}
-  .final-acoes .btn{padding-inline:1rem;flex:1 1 auto;min-width:0}
+  .final-acoes .btn{width:100%;max-width:26rem}
   .barra{display:block}
 }
-@media (max-width:420px){
-  .final-acoes{gap:.5rem}
-  .final-acoes .btn{font-size:1rem;padding-inline:.7rem}
-  .final-acoes .btn .ic-wa{display:none}
-  .final-acoes .redondo{width:3.5rem;height:3.5rem}
-}
+
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{animation:none!important;transition-duration:.01ms!important;transition-delay:0s!important}
 }
@@ -658,7 +652,6 @@ p{margin:0}
     <p data-r style="--i:1">Conte pelo WhatsApp um pouco da sua história. Eu respondo e combinamos o horário da sua avaliação, no Méier ou online.</p>
     <div class="final-acoes" data-r style="--i:2">
       <a class="btn btn--sol btn-agendar" data-wa="agendar" href="%%WA_AGENDAR%%" target="_blank" rel="noopener">%%IC_WA%%Quero agendar minha consulta<span class="brilho"></span></a>
-      <a class="redondo" data-ig href="%%INSTAGRAM%%" target="_blank" rel="noopener" aria-label="Instagram de Bárbara Monteiro">%%IC_IG%%</a>
     </div>
   </div>
 </section>

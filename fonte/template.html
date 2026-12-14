@@ -1,0 +1,958 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>%%NOME%% | %%PROFISSAO%%</title>
+<meta name="claude:search" content="Site institucional de uma página de uma hipnoterapeuta clínica especialista em ansiedade, com atendimento presencial e online. Apresenta o método, os temas atendidos, como são as consultas, o consultório, perguntas frequentes e botões para agendar pelo WhatsApp. Visual claro em tons de areia e caramelo, títulos com destaque amarelo de marca-texto.">
+<meta name="description" content="%%DESCRICAO%%">
+<link rel="canonical" href="%%DOMINIO%%/">
+<meta name="theme-color" content="#F3E6D6">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="%%NOME%%">
+<meta property="og:title" content="%%NOME%% | %%PROFISSAO%%">
+<meta property="og:description" content="%%DESCRICAO%%">
+<meta property="og:url" content="%%DOMINIO%%/">
+<meta property="og:image" content="%%DOMINIO%%/og-image.jpg?v=%%OGV%%">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="%%NOME%%, %%PROFISSAO%%, %%CIDADE%%">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="%%NOME%% | %%PROFISSAO%%">
+<meta name="twitter:description" content="%%DESCRICAO%%">
+<meta name="twitter:image" content="%%DOMINIO%%/og-image.jpg?v=%%OGV%%">
+<meta name="twitter:image:alt" content="%%NOME%%, %%PROFISSAO%%, %%CIDADE%%">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..600;1,400..600&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<script>
+document.documentElement.classList.add('js');
+if (matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('rm');
+</script>
+<script type="application/ld+json">%%JSONLD%%</script>
+<style>
+:root{
+  --papel:#FBF6EF; --areia:#F3E6D6; --areia2:#EADBC7; --branco:#FFFFFF;
+  --caramelo:#8C6A4A; --cafe:#3B2A20; --tinta:#2A221C; --texto:#3D342C; --suave:#6B5D50;
+  --girassol:#FBD007; --sol-suave:rgba(251,208,7,.5); --linha:#E4D5C1;
+  --serif:'Lora',Georgia,'Times New Roman',serif;
+  --sans:'Source Sans 3','Segoe UI',system-ui,-apple-system,sans-serif;
+  --ease:cubic-bezier(.22,.8,.24,1);
+  --cab:72px;
+  --wrap:1180px; --gut:clamp(1.25rem,4.5vw,2.5rem);
+  interpolate-size:allow-keywords;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:calc(var(--cab) + 12px)}
+html.rm{scroll-behavior:auto}
+body{margin:0;background:var(--papel);color:var(--texto);font-family:var(--sans);font-size:1.09375rem;line-height:1.7;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+*{-webkit-tap-highlight-color:transparent}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+h1,h2,h3{font-family:var(--serif);color:var(--tinta);font-weight:500;margin:0;text-wrap:balance;line-height:1.28}
+p{margin:0}
+:focus{outline:none}
+:focus-visible{outline:2.5px solid var(--cafe);outline-offset:3px;border-radius:4px}
+.secao--cafe :focus-visible,.rodape :focus-visible,.faixa :focus-visible{outline-color:var(--girassol)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.sr:focus-visible{z-index:100;left:1rem;top:1rem;width:auto;height:auto;clip:auto;padding:.8rem 1.1rem;background:var(--cafe);color:#FFF8EE;border-radius:6px;font-weight:600}
+.wrap{width:100%;max-width:var(--wrap);margin-inline:auto;padding-inline:var(--gut)}
+.secao{padding-block:clamp(4.5rem,3rem + 5vw,7.5rem)}
+.secao--areia{background:var(--areia)}
+.secao--branco{background:var(--branco)}
+.secao--cafe{background:var(--cafe);color:#EFE4D6}
+.secao--cafe h2{color:#FFF8EE}
+
+/* ---------- marca-texto (assinatura) ---------- */
+.mt{color:var(--tinta)}
+.mt-p{position:relative;z-index:0;white-space:nowrap}
+.mt-p::before{content:"";position:absolute;z-index:-1;left:-.1em;right:-.1em;top:.22em;bottom:.02em;background:var(--girassol);border-radius:3px;transform:scaleX(1);transform-origin:left center}
+.mt-p:not(:last-child):not(.fim)::before{right:-.4em}
+.js:not(.rm) .mt-p::before{transform:scaleX(0);transition:transform .55s var(--ease);transition-delay:calc(var(--i,0) * 110ms + var(--d,0ms))}
+.js:not(.rm) .mt.on .mt-p::before{transform:scaleX(1)}
+
+/* ---------- títulos ---------- */
+.titulo{font-size:clamp(1.95rem,1.3rem + 2.5vw,3.05rem);line-height:1.14;letter-spacing:-.012em}
+.cabeca{max-width:46rem;margin-bottom:clamp(2.25rem,1.5rem + 2.5vw,3.5rem)}
+.cabeca p{margin-top:1.1rem;color:var(--suave);max-width:38rem}
+.cabeca--centro{margin-inline:auto;text-align:center}
+.cabeca--centro p{margin-inline:auto}
+
+/* ---------- botões ---------- */
+.btn{position:relative;isolation:isolate;overflow:hidden;display:inline-flex;align-items:center;justify-content:center;gap:.6rem;min-height:3.5rem;padding:.5rem 1.6rem;border-radius:6px;border:0;background:var(--cafe);color:#FFF8EE;font:600 1.05rem/1.2 var(--sans);text-decoration:none;cursor:pointer;transition:color .22s var(--ease),scale .18s var(--ease),opacity .7s var(--ease),transform .8s var(--ease);touch-action:manipulation;text-align:center}
+.btn::before{content:"";position:absolute;inset:0;z-index:-1;background:var(--girassol);transform:scaleX(0);transform-origin:left center;transition:transform .32s var(--ease)}
+.btn svg{width:1.3em;height:1.3em;flex:none}
+@media (hover:hover){.btn:hover{color:var(--tinta)}.btn:hover::before{transform:scaleX(1)}}
+.btn:focus-visible{color:var(--tinta)}
+.btn:focus-visible::before{transform:scaleX(1)}
+.btn:active{scale:.97}
+.btn--sol{background:var(--girassol);color:var(--tinta)}
+.btn--sol::before{background:#FFF8EE}
+.btn--linha{background:transparent;color:var(--cafe);box-shadow:inset 0 0 0 1.5px var(--cafe)}
+.btn--linha::before{background:var(--cafe)}
+@media (hover:hover){.btn--linha:hover{color:#FFF8EE}}
+.btn--linha:focus-visible{color:#FFF8EE}
+.btn .brilho{position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(105deg,transparent 30%,rgba(255,255,255,.55) 50%,transparent 70%);transform:translateX(-120%)}
+.btn.brilhou .brilho{animation:brilho 1s var(--ease) .15s 1 both}
+@keyframes brilho{to{transform:translateX(120%)}}
+.btn.brilhou .ic-wa{animation:balanca .7s var(--ease) .35s 1}
+@keyframes balanca{0%,100%{transform:rotate(0)}20%{transform:rotate(-14deg)}45%{transform:rotate(11deg)}70%{transform:rotate(-6deg)}}
+.onda{position:absolute;z-index:0;border-radius:50%;width:12px;height:12px;margin:-6px 0 0 -6px;background:rgba(251,208,7,.55);pointer-events:none;transform:scale(0);animation:onda .6s var(--ease) forwards}
+.btn--sol .onda,.btn:hover .onda{background:rgba(59,42,32,.18)}
+@keyframes onda{to{transform:scale(var(--s,30));opacity:0}}
+
+/* ---------- cabeçalho ---------- */
+.cab{position:fixed;inset:0 0 auto 0;z-index:50;height:var(--cab);transition:transform .3s var(--ease)}
+.cab::before{content:"";position:absolute;inset:0;z-index:-1;background:rgba(251,246,239,.88);-webkit-backdrop-filter:blur(14px) saturate(1.2);backdrop-filter:blur(14px) saturate(1.2)}
+.cab.rolou::before{box-shadow:0 1px 0 var(--linha),0 10px 24px -20px rgba(42,34,28,.5)}
+.cab.some{transform:translateY(-100%)}
+.cab .wrap{height:100%;display:flex;align-items:center;gap:1.5rem;max-width:1320px}
+.marca{display:flex;flex-direction:column;text-decoration:none;line-height:1.1;margin-right:auto;padding-block:.3rem}
+.marca b{font:500 1.3rem/1.1 var(--serif);color:var(--tinta)}
+.marca span{font-size:.86rem;color:var(--suave);letter-spacing:.01em;margin-top:.15rem}
+.menu{display:flex;gap:.25rem}
+.menu a{position:relative;display:inline-flex;align-items:center;min-height:44px;padding:0 .8rem;text-decoration:none;font-weight:600;font-size:.98rem;color:var(--texto);border-radius:6px;transition:color .2s var(--ease)}
+.menu a::after{content:"";position:absolute;left:50%;bottom:6px;width:6px;height:6px;margin-left:-3px;border-radius:50%;background:var(--girassol);box-shadow:0 0 0 1.5px rgba(59,42,32,.25);transform:scale(0);transition:transform .25s var(--ease)}
+.menu a.ativo::after{transform:scale(1)}
+@media (hover:hover){.menu a:hover{color:var(--tinta)}}
+.cab .btn{min-height:2.9rem;padding:.4rem 1.2rem;font-size:.98rem}
+.leitura{position:absolute;left:0;right:0;bottom:0;height:2px;background:var(--girassol);transform:scaleX(0);transform-origin:left center}
+.hamb{display:none;position:relative;width:48px;height:48px;border:0;background:transparent;border-radius:50%;cursor:pointer;color:var(--tinta)}
+.hamb i{position:absolute;left:13px;right:13px;height:2px;background:currentColor;border-radius:2px;transition:transform .3s var(--ease),opacity .2s var(--ease)}
+.hamb i:nth-child(1){top:17px}.hamb i:nth-child(2){top:23px}.hamb i:nth-child(3){top:29px}
+.menu-aberto .hamb i:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.menu-aberto .hamb i:nth-child(2){opacity:0}
+.menu-aberto .hamb i:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+.painel{position:fixed;inset:0;z-index:45;background:var(--papel);padding:calc(var(--cab) + 1.5rem) var(--gut) 2rem;display:flex;flex-direction:column;gap:2rem;clip-path:inset(0 100% 0 0);visibility:hidden;transition:clip-path .5s var(--ease),visibility 0s linear .5s;overflow-y:auto}
+.painel::before{content:"";position:absolute;left:0;right:0;top:var(--cab);height:2px;background:var(--girassol)}
+.menu-aberto .painel{clip-path:inset(0 0 0 0);visibility:visible;transition:clip-path .5s var(--ease),visibility 0s}
+.painel nav{display:flex;flex-direction:column}
+.painel nav a{position:relative;display:flex;align-items:center;gap:.8rem;min-height:56px;font:500 1.75rem/1.2 var(--serif);color:var(--tinta);text-decoration:none;border-bottom:1px solid var(--linha);opacity:0;transform:translateX(-14px);transition:opacity .3s var(--ease),transform .4s var(--ease)}
+.painel nav a::after{content:"";width:9px;height:9px;border-radius:50%;background:var(--girassol);box-shadow:0 0 0 1.5px rgba(59,42,32,.25);transform:scale(0);transition:transform .25s var(--ease)}
+.painel nav a.ativo::after{transform:scale(1)}
+.menu-aberto .painel nav a{opacity:1;transform:none;transition-delay:calc(.34s + var(--i) * 60ms)}
+.painel-acoes{display:flex;flex-direction:column;gap:.8rem;opacity:0;transform:translateY(14px);transition:opacity .3s var(--ease),transform .5s var(--ease)}
+.menu-aberto .painel-acoes{opacity:1;transform:none;transition-delay:.66s}
+.painel-acoes .btn{width:100%}
+.menu-aberto{overflow:hidden}
+
+/* ---------- hero ---------- */
+.hero{background:var(--areia);padding-top:var(--cab);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-areas:"foto texto";min-height:min(100svh,960px)}
+.hero-foto{grid-area:foto;position:relative;margin:clamp(1.5rem,3vw,2.75rem) 0 clamp(1.5rem,3vw,2.75rem) clamp(1.25rem,4vw,4rem);overflow:hidden;background:var(--areia2);border:12px solid var(--branco);border-radius:6px;box-shadow:0 1px 0 var(--linha),0 34px 60px -36px rgba(42,34,28,.6)}
+.hero-foto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:58% 22%}
+.hero-texto{grid-area:texto;align-self:center;padding:3rem clamp(1.5rem,5vw,5rem) 3.5rem clamp(1.5rem,4.5vw,4.5rem);max-width:40rem}
+.hero h1{font-size:clamp(2.3rem,1.3rem + 3.6vw,4.1rem);line-height:1.08;letter-spacing:-.018em}
+.hero-sub{margin-top:1.4rem;font-size:clamp(1.09375rem,1rem + .35vw,1.25rem);line-height:1.6;color:var(--texto);max-width:34rem}
+.hero .btn{margin-top:2rem}
+.hero-destaques{grid-area:destaques;align-self:start;list-style:none;margin:0;padding:2.5rem clamp(1.5rem,5vw,5rem) 3.5rem clamp(1.5rem,4.5vw,4.5rem);display:flex;flex-wrap:wrap;gap:.75rem 2rem}
+.hero-destaques li{display:flex;align-items:center;gap:.7rem;font-weight:600;color:var(--tinta);font-size:1rem}
+.hero-destaques svg{width:2.6rem;height:2.6rem;flex:none;padding:.6rem;border-radius:50%;background:var(--papel);color:var(--cafe);box-shadow:inset 0 0 0 1px var(--linha)}
+
+/* ---------- antes de tudo ---------- */
+.antes .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(2.5rem,6vw,6rem);align-items:start}
+.antes-destaque{margin-top:1.5rem;font:italic 500 clamp(1.25rem,1.1rem + .6vw,1.5rem)/1.45 var(--serif);color:var(--tinta)}
+.antes-apoio{margin-top:1.1rem;color:var(--suave)}
+.antes .btn{margin-top:2rem}
+.frases{list-style:none;margin:0;padding:0;border-top:1px solid var(--linha)}
+.frases li{padding:1.35rem 0 1.35rem 2.4rem;border-bottom:1px solid var(--linha);position:relative;font:italic 400 clamp(1.12rem,1.05rem + .3vw,1.28rem)/1.5 var(--serif);color:var(--tinta)}
+.frases li::before{content:"“";position:absolute;left:0;top:.85rem;font:500 2.6rem/1 var(--serif);color:var(--caramelo)}
+.frases .fp{position:relative;z-index:0}
+.frases .fp::before{content:"";position:absolute;z-index:-1;left:-.06em;right:-.3em;top:.25em;bottom:.02em;background:var(--sol-suave);border-radius:.15em .3em .2em .25em;transform:scaleX(0);transform-origin:left center;transition:transform .45s var(--ease);transition-delay:calc(var(--i,0) * 35ms)}
+.frases li.marcada .fp::before{transform:scaleX(1)}
+@media (hover:hover){.frases li:hover .fp::before{transform:scaleX(1)}}
+
+/* ---------- cartões ---------- */
+.cartao{position:relative;background:var(--branco);border:1px solid var(--linha);border-radius:10px;padding:clamp(1.6rem,1.2rem + 1.2vw,2.25rem);transition:transform .25s var(--ease),box-shadow .25s var(--ease)}
+.cartao{transition:transform .8s var(--ease),opacity .7s var(--ease),translate .25s var(--ease),scale .2s var(--ease)}
+@media (hover:hover){.cartao:hover{translate:0 -4px;box-shadow:0 14px 30px -18px rgba(59,42,32,.35)}}
+.cartao:active{scale:.985}
+.cartao h3{font-size:clamp(1.5rem,1.3rem + .6vw,1.8rem);line-height:1.2}
+.cartao p{margin-top:.9rem;color:var(--texto)}
+.etiqueta{display:inline-block;position:relative;z-index:0;margin-top:.7rem;font-weight:700;font-size:.92rem;color:var(--tinta);letter-spacing:.01em}
+.etiqueta::before{content:"";position:absolute;z-index:-1;left:-.35em;right:-.35em;top:.3em;bottom:.05em;background:var(--girassol);border-radius:.15em .35em .2em .3em}
+.etiqueta.chega{animation:pulso .55s var(--ease)}
+@keyframes pulso{40%{transform:scale(1.08)}}
+.ic-cartao{display:grid;place-items:center;width:3.1rem;height:3.1rem;border-radius:50%;background:var(--areia);color:var(--cafe);margin-bottom:1.3rem;position:relative}
+.ic-cartao svg{width:1.55rem;height:1.55rem}
+.ic-cartao::after{content:"";position:absolute;inset:-5px;border-radius:50%;border:1px dashed rgba(140,106,74,.45)}
+.ic-cartao i{position:absolute;inset:-5px;border-radius:50%}
+.ic-cartao i::before{content:"";position:absolute;top:-3px;left:50%;width:6px;height:6px;margin-left:-3px;border-radius:50%;background:var(--girassol);box-shadow:0 0 0 1px rgba(59,42,32,.3)}
+.ic-cartao.gira i{animation:gira .9s var(--ease)}
+@keyframes gira{to{transform:rotate(360deg)}}
+.grade{display:grid;gap:1.4rem}
+.grade--3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.pontos{display:none}
+
+/* ---------- faixa de objetivos ---------- */
+.faixa{background:var(--caramelo);color:#FFF8EE;padding-block:clamp(4rem,3rem + 4vw,6.5rem)}
+.faixa h2{color:#FFF8EE}
+.objetivos{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0}
+.objetivos li{padding:.4rem 1.6rem 0;border-left:1px solid rgba(255,248,238,.28);font-size:1.06rem;line-height:1.55}
+.objetivos li:first-child{border-left:0;padding-left:0}
+.objetivos svg{display:block;width:2.4rem;height:2.4rem;margin-bottom:1rem;color:#FFF8EE}
+.objetivos svg .sol{fill:var(--girassol);stroke:none}
+
+/* ---------- como funciona ---------- */
+.passos{position:relative}
+.passos-lista{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:2rem}
+.passos-linha{position:absolute;left:1.6rem;right:1.6rem;top:1.6rem;height:2px;background:var(--linha);pointer-events:none}
+.passos-linha i{position:absolute;inset:0;background:var(--girassol);transform:scaleX(0);transform-origin:left center}
+.passo{position:relative}
+.passo-num{position:relative;z-index:1;display:grid;place-items:center;width:3.2rem;height:3.2rem;border-radius:50%;background:var(--branco);border:1.5px solid var(--cafe);font:600 1.1rem/1 var(--serif);color:var(--cafe)}
+.passo.chegou .passo-num{background:var(--girassol);border-color:var(--tinta);animation:pulso .6s var(--ease)}
+.passo h3{margin-top:1.3rem;font-size:1.45rem}
+.passo p{margin-top:.6rem;color:var(--texto)}
+.passos-cta{margin-top:3rem;text-align:center}
+
+/* ---------- local ---------- */
+.local .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(2.5rem,6vw,5.5rem);align-items:start}
+.local-intro{margin-top:1.1rem;color:var(--texto);max-width:34rem}
+.endereco{margin-top:2rem;display:flex;gap:1rem;align-items:flex-start;background:var(--branco);border:1px solid var(--linha);border-radius:10px;padding:1.4rem 1.5rem}
+.endereco svg{width:1.6rem;height:1.6rem;flex:none;color:var(--caramelo);margin-top:.2rem}
+.endereco strong{display:block;font:500 1.2rem/1.3 var(--serif);color:var(--tinta)}
+.endereco address{font-style:normal;color:var(--texto);margin-top:.25rem}
+.link-sub{display:inline-flex;align-items:center;min-height:44px;font-weight:700;color:var(--cafe);text-decoration:underline;text-decoration-color:var(--girassol);text-decoration-thickness:3px;text-underline-offset:5px}
+.online{margin-top:1.4rem;border-radius:10px;background:var(--papel);padding:1.5rem;border:1px solid var(--linha)}
+.online h3{font-size:1.35rem}
+.online ul{list-style:none;margin:.9rem 0 1.4rem;padding:0;display:grid;gap:.55rem}
+.online li{display:flex;align-items:center;gap:.75rem}
+.online li svg{width:1.35rem;height:1.35rem;color:var(--caramelo);flex:none}
+.fotos-local{position:relative;margin:0;padding-bottom:4.5rem}
+.fotos-local .f1{overflow:hidden;border-radius:4px;aspect-ratio:4/5;background:var(--areia2)}
+.fotos-local .f1 img{width:100%;height:100%;object-fit:cover}
+.fotos-local .f2{position:absolute;left:-2.2rem;bottom:0;width:44%;margin:0;background:var(--branco);padding:.5rem .5rem .6rem;border-radius:4px;box-shadow:0 18px 40px -22px rgba(42,34,28,.5)}
+.fotos-local .f2 .mold{overflow:hidden;aspect-ratio:4/5}
+.fotos-local .f2 img{width:100%;height:100%;object-fit:cover}
+.fotos-local figcaption{font-size:.85rem;line-height:1.35;color:var(--suave);padding:.5rem .2rem 0}
+
+/* ---------- quem sou eu ---------- */
+.sobre .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(2.5rem,6vw,6rem);align-items:center}
+.sobre-bio{margin-top:1.4rem;display:grid;gap:1rem;color:var(--texto);max-width:36rem}
+.assinatura{margin-top:1.6rem;padding-top:1.2rem;border-top:1px solid var(--linha);font-weight:600;color:var(--tinta)}
+.assinatura span{display:block;font-weight:400;color:var(--suave);font-size:.98rem}
+.sobre-acoes{margin-top:1.8rem;display:flex;flex-wrap:wrap;gap:.8rem}
+.foto-sobre{position:relative;margin:0;max-width:440px;justify-self:end;width:100%}
+.foto-sobre .mold{overflow:hidden;border-radius:4px;aspect-ratio:4/5;background:var(--areia2)}
+.foto-sobre img{width:100%;height:100%;object-fit:cover;object-position:50% 12%}
+.selo{position:absolute;left:-1.6rem;bottom:2rem;background:var(--girassol);color:var(--tinta);font:700 1.05rem/1.25 var(--sans);padding:.9rem 1.2rem;border-radius:10px;box-shadow:0 14px 30px -16px rgba(42,34,28,.55);white-space:nowrap}
+
+/* ---------- dúvidas ---------- */
+.faq{max-width:780px;margin-inline:auto}
+.faq details{border-bottom:1px solid var(--linha)}
+.faq details:first-of-type{border-top:1px solid var(--linha)}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem;min-height:64px;padding:1.1rem 0;font:500 clamp(1.12rem,1.05rem + .3vw,1.28rem)/1.4 var(--serif);color:var(--tinta)}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary .mais{position:relative;flex:none;width:2.2rem;height:2.2rem;border-radius:50%;background:var(--areia)}
+.faq summary .mais::before,.faq summary .mais::after{content:"";position:absolute;left:50%;top:50%;width:12px;height:2px;margin:-1px 0 0 -6px;background:var(--cafe);border-radius:2px;transition:transform .3s var(--ease)}
+.faq summary .mais::after{transform:rotate(90deg)}
+.faq details[open] summary .mais{background:var(--girassol)}
+.faq details[open] summary .mais::after{transform:rotate(0)}
+.faq-resp{padding:0 3rem 1.5rem 0;color:var(--texto)}
+.faq details::details-content{block-size:0;overflow:hidden;transition:block-size .4s var(--ease),content-visibility .4s allow-discrete}
+.faq details[open]::details-content{block-size:auto}
+@supports not selector(::details-content){.faq details[open] .faq-resp{animation:surge .35s var(--ease)}}
+@keyframes surge{from{opacity:0;transform:translateY(-6px)}}
+.caixa-duvida{margin-top:2.5rem;background:var(--areia);border-radius:10px;padding:clamp(1.5rem,1rem + 2vw,2.25rem);display:flex;align-items:center;justify-content:space-between;gap:1.5rem;flex-wrap:wrap}
+.caixa-duvida h3{font-size:1.4rem}
+.caixa-duvida p{color:var(--suave);margin-top:.3rem}
+
+/* ---------- chamada final ---------- */
+.final{text-align:center;position:relative;overflow:hidden}
+.final .titulo{font-size:clamp(2.1rem,1.3rem + 3vw,3.6rem);max-width:44rem;margin-inline:auto}
+.final p{max-width:34rem;margin:1.3rem auto 0;color:#E6D8C6}
+.final-acoes{margin-top:2.2rem;display:flex;justify-content:center;align-items:center;gap:.8rem;flex-wrap:nowrap}
+
+/* ---------- ícones redondos ---------- */
+.redondo{position:relative;isolation:isolate;overflow:hidden;display:inline-grid;place-items:center;width:3.5rem;height:3.5rem;flex:none;border-radius:50%;color:#FFF8EE;box-shadow:inset 0 0 0 1.5px rgba(255,248,238,.5);transition:color .25s var(--ease),scale .18s var(--ease),opacity .7s var(--ease),transform .8s var(--ease);text-decoration:none}
+.redondo::before{content:"";position:absolute;inset:0;z-index:-1;border-radius:50%;background:var(--girassol);transform:scale(0);transition:transform .3s var(--ease)}
+.redondo svg{width:1.45rem;height:1.45rem}
+@media (hover:hover){.redondo:hover{color:var(--tinta)}.redondo:hover::before{transform:scale(1)}}
+.redondo:active{scale:.92;color:var(--tinta)}
+.redondo:active::before,.redondo:focus-visible::before{transform:scale(1)}
+.redondo:focus-visible{color:var(--tinta)}
+
+/* ---------- rodapé ---------- */
+.rodape{background:var(--tinta);color:#D9CBB8;text-align:center;padding:4rem 0 calc(2.2rem + env(safe-area-inset-bottom))}
+.rodape .nome{font:500 1.9rem/1.2 var(--serif);color:#FFF8EE}
+.rodape .prof{margin-top:.3rem;color:#CDBEA9}
+.rodape .link-sub{color:#FFF8EE;margin-top:1rem}
+.rodape address{font-style:normal;margin-top:1rem;max-width:30rem;margin-inline:auto;line-height:1.6;color:#CDBEA9}
+.rodape .redes{display:flex;justify-content:center;gap:.8rem;margin-top:1.8rem}
+.rodape .fio{height:1px;background:rgba(255,248,238,.14);margin:2.2rem auto 1.4rem;max-width:var(--wrap)}
+.rodape small{font-size:.9rem;color:#B9AA95}
+.rodape small a{display:inline-flex;align-items:center;min-height:44px;color:#FFF8EE;text-decoration:underline;text-decoration-color:var(--girassol);text-underline-offset:4px}
+
+/* ---------- barra fixa e aviso ---------- */
+.barra{position:fixed;left:0;right:0;bottom:0;z-index:40;padding:.7rem var(--gut) calc(.7rem + env(safe-area-inset-bottom));background:rgba(251,246,239,.92);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);box-shadow:0 -1px 0 var(--linha);transform:translateY(110%);transition:transform .35s var(--ease);display:none}
+.barra .btn{width:100%}
+.barra.ve{transform:none}
+.barra.sinal .btn::before{animation:marca 1.1s var(--ease) .3s 1}
+@keyframes marca{0%{transform:scaleX(0)}45%,60%{transform:scaleX(1)}100%{transform:scaleX(1);transform-origin:right center;opacity:0}}
+.aviso{position:fixed;left:50%;bottom:calc(1.2rem + env(safe-area-inset-bottom));z-index:60;transform:translate(-50%,140%);opacity:0;background:var(--tinta);color:#FFF8EE;padding:.8rem 1.2rem;border-radius:8px;font-weight:600;font-size:.98rem;box-shadow:0 12px 30px -14px rgba(0,0,0,.5);transition:transform .35s var(--ease),opacity .25s var(--ease);max-width:calc(100% - 2rem);text-align:center;pointer-events:none}
+.aviso.ve{transform:translate(-50%,0);opacity:1}
+.barra-ativa .aviso{bottom:calc(5.6rem + env(safe-area-inset-bottom))}
+
+/* ---------- revelações ---------- */
+.js:not(.rm) [data-r]{opacity:0;transform:translateY(22px);transition:opacity .7s var(--ease),transform .8s var(--ease);transition-delay:calc(var(--i,0) * 90ms)}
+.js:not(.rm) [data-r].in{opacity:1;transform:none}
+.varre{position:relative;overflow:hidden}
+.varre::after{content:"";position:absolute;inset:0;z-index:2;background:var(--girassol);transform:scaleX(0);transform-origin:left center;pointer-events:none}
+.js:not(.rm) .in .varre::after,.js:not(.rm) .varre.in::after,.js:not(.rm) .pronto .hero-foto::after{animation:varre 1.1s var(--ease) var(--vd,0s) both}
+@keyframes varre{0%{transform:scaleX(0);transform-origin:left center}46%{transform:scaleX(1);transform-origin:left center}54%{transform:scaleX(1);transform-origin:right center}100%{transform:scaleX(0);transform-origin:right center}}
+.js:not(.rm) [data-foto] img{opacity:0;transform:scale(1.18);transition:opacity .01s var(--ease) calc(var(--vd,0s) + .55s),transform 1.7s var(--ease) calc(var(--vd,0s) + .5s)}
+.js:not(.rm) [data-foto].in img{opacity:1;transform:scale(1.06)}
+.js:not(.rm) .hero [data-h]{opacity:0;transform:translateY(18px)}
+.js:not(.rm) .pronto .hero [data-h]{opacity:1;transform:none;transition:opacity .8s var(--ease),transform .9s var(--ease);transition-delay:var(--d)}
+.js:not(.rm) .hero-foto{opacity:0;transform:translateY(26px) scale(.97)}
+.js:not(.rm) .pronto .hero-foto{opacity:1;transform:none;transition:opacity .6s var(--ease),transform 1s var(--ease)}
+.js:not(.rm) .hero-foto img{opacity:0;transform:scale(1.18)}
+.js:not(.rm) .pronto .hero-foto img{opacity:1;transform:scale(1.04);transition:opacity .01s var(--ease) .78s,transform 1.9s var(--ease) .72s}
+/* títulos: as palavras chegam uma a uma e depois passa o marca-texto */
+.w{display:inline-block}
+.js:not(.rm) .titulo[data-r]{opacity:1;transform:none}
+.js:not(.rm) .ww .w{opacity:0;transform:translateY(.6em) rotate(2deg);transform-origin:left bottom;transition:opacity .5s var(--ease),transform .8s var(--ease);transition-delay:calc(var(--w,0) * 45ms + var(--wd,0ms))}
+.js:not(.rm) .ww.vai .w{opacity:1;transform:none}
+/* objetivos: o ponto amarelo do ícone aparece depois do texto */
+.objetivos svg .sol{transform-box:fill-box;transform-origin:center}
+.js:not(.rm) .objetivos li .sol{transform:scale(0);transition:transform .6s var(--ease) calc(var(--i,0) * 90ms + .5s)}
+.js:not(.rm) .objetivos li.in .sol{transform:scale(1)}
+/* botões: no toque, o marca-texto enche o botão; o ícone responde */
+.ic-wa{transition:transform .2s var(--ease)}
+.btn:active .ic-wa{transform:scale(1.18) rotate(-10deg)}
+@media (hover:none){
+  .btn:active{color:var(--tinta)}
+  .btn:active::before{transform:scaleX(1);transition-duration:.18s}
+  .btn--linha:active{color:#FFF8EE}
+}
+/* menu do computador: traço amarelo no hover */
+.menu a::before{content:"";position:absolute;left:.8rem;right:.8rem;bottom:13px;height:2px;border-radius:2px;background:var(--girassol);transform:scaleX(0);transform-origin:left center;transition:transform .22s var(--ease)}
+@media (hover:hover){.menu a:hover::before{transform:scaleX(1)}}
+/* menu do celular: a faixa amarela passa antes do painel */
+.painel-sol{position:fixed;inset:0;z-index:46;background:var(--girassol);clip-path:inset(0 100% 0 0);visibility:hidden;pointer-events:none}
+.js:not(.rm) .menu-aberto .painel-sol{visibility:visible;animation:sol-passa .62s var(--ease) both}
+@keyframes sol-passa{0%{clip-path:inset(0 100% 0 0)}50%{clip-path:inset(0 0 0 0)}100%{clip-path:inset(0 0 0 100%)}}
+.js:not(.rm) .menu-aberto .painel{transition:clip-path .5s var(--ease) .18s,visibility 0s}
+.lk{position:relative;z-index:0}
+.lk::before{content:"";position:absolute;z-index:-1;left:-.1em;right:-.1em;top:.32em;bottom:.02em;background:var(--girassol);border-radius:3px;transform:scaleX(0);transform-origin:left center;transition:transform .24s var(--ease)}
+.painel nav a.toque .lk::before{transform:scaleX(1)}
+.painel nav a:active{scale:.98}
+.js:not(.rm) .cartao[data-r]{transition:opacity .7s var(--ease) calc(var(--i,0) * 90ms),transform .8s var(--ease) calc(var(--i,0) * 90ms),translate .25s var(--ease),scale .2s var(--ease)}
+.js:not(.rm) .btn[data-r]{transition:opacity .7s var(--ease) calc(var(--i,0) * 90ms),transform .8s var(--ease) calc(var(--i,0) * 90ms),color .22s var(--ease),scale .18s var(--ease)}
+.js:not(.rm) .pronto .hero .btn[data-h]{transition:opacity .8s var(--ease) var(--d),transform .9s var(--ease) var(--d),color .22s var(--ease),scale .18s var(--ease)}
+.js:not(.rm) .ic-cartao,.js:not(.rm) .etiqueta{opacity:0;transform:translateY(8px);transition:opacity .5s var(--ease),transform .5s var(--ease);transition-delay:calc(var(--i,0) * 90ms + .25s)}
+.js:not(.rm) .in .ic-cartao,.js:not(.rm) .in .etiqueta{opacity:1;transform:none}
+
+/* ---------- tablet ---------- */
+@media (max-width:1040px){
+  .menu{display:none}
+  .hamb{display:inline-block}
+  .cab .btn{display:none}
+  .grade--3{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .grade--3 > :last-child:nth-child(odd){grid-column:1 / -1}
+  .objetivos{grid-template-columns:repeat(2,minmax(0,1fr));gap:2rem 0}
+  .objetivos li:nth-child(3){border-left:0;padding-left:0}
+  .passos-lista{grid-template-columns:repeat(2,minmax(0,1fr));gap:2.5rem 2rem}
+  .passos-linha{display:none}
+}
+@media (min-width:761px) and (max-width:1040px){
+  .hero{min-height:auto}
+  .hero-texto{padding:2.5rem 2rem 2.5rem 1.75rem}
+  .hero h1{font-size:clamp(2.1rem,1rem + 3vw,2.7rem)}
+  .hero-destaques{padding-inline:1.75rem 2rem;flex-direction:column}
+}
+
+/* ---------- celular ---------- */
+@media (max-width:760px){
+  :root{--cab:64px}
+  .hero{grid-template-columns:minmax(0,1fr);grid-template-areas:"texto" "foto";grid-template-rows:auto;min-height:0;padding-bottom:2.4rem}
+  .hero-texto{padding:1.6rem var(--gut) 0;text-align:center;max-width:none}
+  .hero h1{font-size:clamp(2.1rem,1.4rem + 3.4vw,2.6rem)}
+  .hero-sub{margin-inline:auto;font-size:1.09375rem}
+  .hero .btn{margin-top:1.5rem;width:100%;max-width:26rem}
+  .hero-foto{margin:1.8rem var(--gut) 0;height:min(112vw,540px);border-width:10px}
+  .hero-foto img{height:112%;top:-6%;will-change:transform}
+  .hero-destaques{padding:1.6rem var(--gut) 2.4rem;flex-direction:column;align-items:center;gap:.9rem}
+  .titulo,.cabeca,.cabeca p{text-align:center;margin-inline:auto}
+  .antes .wrap,.local .wrap,.sobre .wrap{grid-template-columns:minmax(0,1fr)}
+  .antes-texto,.local-texto,.sobre-texto{text-align:center}
+  .antes .btn,.sobre-acoes .btn,.online .btn{width:100%}
+  .sobre-acoes{justify-content:center}
+  .frases li{text-align:left}
+  .carrossel{display:flex;gap:1rem;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;margin-inline:calc(var(--gut) * -1);padding:.6rem 10vw 1.2rem;scrollbar-width:none;align-items:flex-start}
+  .carrossel::-webkit-scrollbar{display:none}
+  .carrossel > .cartao{flex:0 0 80vw;scroll-snap-align:center;scale:var(--k,1)}
+  .carrossel > .cartao,.js:not(.rm) .carrossel > .cartao[data-r].in{opacity:var(--o,1);transition:transform .8s var(--ease),scale .12s var(--ease)}
+  .grade--3 > :last-child:nth-child(odd){grid-column:auto}
+  .pontos{display:flex;justify-content:center;gap:.2rem;margin-top:.3rem}
+  .pontos button{width:44px;height:44px;border:0;background:transparent;padding:0;cursor:pointer;display:grid;place-items:center}
+  .pontos button i{width:8px;height:8px;border-radius:50%;background:#8F7A63;transition:transform .25s var(--ease),background-color .25s}
+  .pontos button[aria-current="true"] i{background:var(--cafe);transform:scale(1.35)}
+  .objetivos{grid-template-columns:minmax(0,1fr);gap:0}
+  .objetivos li,.objetivos li:first-child,.objetivos li:nth-child(3){border-left:0;padding:1.3rem 0;border-top:1px solid rgba(255,248,238,.28);display:flex;gap:1rem;align-items:center;text-align:left}
+  .objetivos li:first-child{border-top:0}
+  .objetivos svg{margin:0;flex:none}
+  .passos-lista{grid-template-columns:minmax(0,1fr);gap:2.2rem;padding-left:4.4rem}
+  .passos-linha{display:block;left:1.55rem;right:auto;top:.4rem;bottom:.4rem;width:2px;height:auto}
+  .passos-linha i{transform:scaleY(0);transform-origin:center top}
+  .passo-num{position:absolute;left:-4.4rem;top:-.2rem}
+  .passo h3{margin-top:0}
+  .passos-cta .btn{width:100%}
+  .fotos-local{padding-bottom:3.5rem;margin-top:.5rem}
+  .fotos-local .f2{left:-.6rem;width:48%}
+  .endereco{text-align:left}
+  .online{text-align:left}
+  .foto-sobre{justify-self:center;max-width:380px;order:-1}
+  .selo{left:-.6rem;bottom:1.2rem}
+  .faq-resp{padding-right:0}
+  .caixa-duvida{flex-direction:column;align-items:stretch;text-align:center}
+  .caixa-duvida .btn{width:100%}
+  .final-acoes{gap:.6rem}
+  .final-acoes .btn{padding-inline:1rem;flex:1 1 auto;min-width:0}
+  .barra{display:block}
+}
+@media (max-width:420px){
+  .final-acoes{gap:.5rem}
+  .final-acoes .btn{font-size:1rem;padding-inline:.7rem}
+  .final-acoes .btn .ic-wa{display:none}
+  .final-acoes .redondo{width:3.5rem;height:3.5rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition-duration:.01ms!important;transition-delay:0s!important}
+}
+</style>
+</head>
+<body>
+<a class="sr" href="#conteudo">Ir para o conteúdo</a>
+
+<header class="cab" id="cab">
+  <div class="wrap">
+    <a class="marca" href="#topo" aria-label="%%NOME%%, voltar ao início"><b>%%NOME%%</b><span>%%LINHA_CAB%%</span></a>
+    <nav class="menu" aria-label="Menu principal">
+      <a href="#metodo">Método</a><a href="#atendimentos">Atendimentos</a><a href="#local">Local</a><a href="#sobre">Sobre</a><a href="#duvidas">Dúvidas</a>
+    </nav>
+    <a class="btn" data-wa="agendar" href="%%WA_AGENDAR%%" target="_blank" rel="noopener">Agendar consulta</a>
+    <button class="hamb" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="painel"><i></i><i></i><i></i></button>
+  </div>
+  <div class="leitura" aria-hidden="true"></div>
+</header>
+
+<div class="painel-sol" aria-hidden="true"></div>
+<div class="painel" id="painel" role="dialog" aria-modal="true" aria-label="Menu">
+  <nav aria-label="Menu do celular">
+    <a href="#metodo" style="--i:0"><span class="lk">Método</span></a><a href="#atendimentos" style="--i:1"><span class="lk">Atendimentos</span></a><a href="#local" style="--i:2"><span class="lk">Local</span></a><a href="#sobre" style="--i:3"><span class="lk">Sobre</span></a><a href="#duvidas" style="--i:4"><span class="lk">Dúvidas</span></a>
+  </nav>
+  <div class="painel-acoes">
+    <a class="btn btn-agendar" data-wa="agendar" href="%%WA_AGENDAR%%" target="_blank" rel="noopener">%%IC_WA%%Agendar consulta</a>
+    <a class="btn btn--linha" data-ig href="%%INSTAGRAM%%" target="_blank" rel="noopener">%%IC_IG%%Siga no Instagram</a>
+  </div>
+</div>
+
+<main id="conteudo">
+<!-- HERO -->
+<section class="hero" id="topo" aria-labelledby="h-hero">
+  <figure class="hero-foto varre" style="--vd:.2s">
+    <img src="%%IMG_HERO%%" alt="Bárbara Monteiro sorrindo, com a mão na cintura, de blusa preta" width="860" height="1152" fetchpriority="high">
+  </figure>
+  <div class="hero-texto">
+    <h1 id="h-hero" data-wd="150">Cansou de viver em <span class="mt" data-mt-d="0">estado de alerta?</span></h1>
+    <p class="hero-sub" data-h style="--d:.3s">Com hipnose, regressão e PNL, ensinamos a sua mente a sair do modo automático.</p>
+    <a class="btn btn-agendar" data-h style="--d:.45s" data-wa="agendar" href="%%WA_AGENDAR%%" target="_blank" rel="noopener">%%IC_WA%%Quero agendar minha consulta<span class="brilho"></span></a>
+  </div>
+</section>
+
+<!-- ANTES DE TUDO -->
+<section class="secao antes" aria-labelledby="h-antes">
+  <div class="wrap">
+    <div class="antes-texto">
+      <h2 class="titulo" id="h-antes" data-r>Quando a ansiedade <span class="mt">vira rotina</span></h2>
+      <p class="antes-destaque" data-r style="--i:1">Sentir isso não faz de você uma pessoa fraca. Faz de você alguém que carregou peso demais por tempo demais.</p>
+      <p class="antes-apoio" data-r style="--i:2">Padrões que a mente aprendeu também podem ser revistos. Na hipnoterapia, olhamos para eles com calma e sem julgamento, e construímos outras formas de reagir.</p>
+      <a class="btn btn-agendar" data-r style="--i:3" data-wa="agendar" href="%%WA_AGENDAR%%" target="_blank" rel="noopener">%%IC_WA%%Quero agendar minha consulta<span class="brilho"></span></a>
+    </div>
+    <ul class="frases" aria-label="Frases de quem vive com ansiedade">
+      <li data-r style="--i:0"><span class="fp">Estou numa conversa tranquila e, do nada, preciso sair dali para conseguir respirar.</span></li>
+      <li data-r style="--i:1"><span class="fp">Passo a noite repassando o que eu disse, procurando onde errei.</span></li>
+      <li data-r style="--i:2"><span class="fp">Tenho a sensação de que algo ruim vai acontecer, mesmo quando está tudo bem.</span></li>
+      <li data-r style="--i:3"><span class="fp">Já tentei pensar positivo, mas a minha cabeça volta sempre para o mesmo lugar.</span></li>
+      <li data-r style="--i:4"><span class="fp">Digo sim para tudo e depois me cobro por não dar conta.</span></li>
+    </ul>
+  </div>
+</section>
+
+<!-- MÉTODO -->
+<section class="secao secao--areia" id="metodo" aria-labelledby="h-metodo">
+  <div class="wrap">
+    <div class="cabeca">
+      <h2 class="titulo" id="h-metodo" data-r>Método V.E.: <span class="mt">Vibrar Equilibradamente</span></h2>
+      <p data-r style="--i:1">Criei o Método V.E. juntando três recursos da reprogramação mental. Cada um cuida de uma parte do caminho.</p>
+    </div>
+    <div class="grade grade--3 carrossel" data-carrossel aria-label="Pilares do método">
+      <article class="cartao" data-r style="--i:0">
+        <div class="ic-cartao"><i></i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 14c2 0 2-2 4.5-2s2.5 2 4.5 2 2-2 4.5-2 2.5 2 4.5 2"/><path d="M3 18c2 0 2-1.2 4.5-1.2S10 18 12 18s2-1.2 4.5-1.2S19 18 21 18"/><circle cx="12" cy="7" r="2.5"/></svg></div>
+        <h3>Serenar</h3>
+        <span class="etiqueta">Hipnose clínica</span>
+        <p>Um estado de foco e relaxamento profundo, em que você continua presente e consciente. Com o corpo mais calmo, a mente se abre para novas associações.</p>
+      </article>
+      <article class="cartao" data-r style="--i:1">
+        <div class="ic-cartao"><i></i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12a8 8 0 1 0 2.4-5.7"/><path d="M4 4v4h4"/><path d="M12 8v4l2.5 2"/></svg></div>
+        <h3>Ressignificar</h3>
+        <span class="etiqueta">Regressão terapêutica</span>
+        <p>Voltamos com cuidado a lembranças difíceis, buscando dar a elas outro sentido e diminuir a força que exercem sobre o presente.</p>
+      </article>
+      <article class="cartao" data-r style="--i:2">
+        <div class="ic-cartao"><i></i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 17c3 0 4-10 8-10s5 10 8 10"/><path d="M17 4l3 3-3 3"/><path d="M20 7h-5"/></svg></div>
+        <h3>Reprogramar</h3>
+        <span class="etiqueta">PNL</span>
+        <p>Mexemos na forma como você fala consigo e reage às situações, trocando padrões automáticos por respostas que façam sentido hoje.</p>
+      </article>
+    </div>
+    <div class="pontos" data-pontos aria-label="Escolher pilar"></div>
+  </div>
+</section>
+
+<!-- OBJETIVOS -->
+<section class="faixa" aria-labelledby="h-obj">
+  <div class="wrap">
+    <div class="cabeca">
+      <h2 class="titulo" id="h-obj" data-r>Objetivos <span class="mt">do tratamento</span></h2>
+    </div>
+    <ul class="objetivos">
+      <li data-r style="--i:0"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10c3 0 3-5 6-5s3 10 6 10 3-6 6-6 2 4 4 5 3 0 4 0"/><path d="M3 24h26"/><circle class="sol" cx="26" cy="17" r="2.6"/></svg>Resolver a ansiedade onde ela começa, para deixar as crises para trás</li>
+      <li data-r style="--i:1"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 26c0-9 4-16 18-20-1 12-7 18-14 18"/><path d="M7 26l9-9"/><circle class="sol" cx="22" cy="10" r="2.6"/></svg>Dar um novo sentido a dores do passado que ainda pesam</li>
+      <li data-r style="--i:2"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 11h20l-4-4"/><path d="M27 21H7l4 4"/><circle class="sol" cx="16" cy="16" r="2.6"/></svg>Trocar pensamentos automáticos por respostas mais tranquilas</li>
+      <li data-r style="--i:3"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 4l10 4v7c0 7-4.5 11-10 13C10.5 26 6 22 6 15V8z"/><circle class="sol" cx="16" cy="15" r="2.6"/></svg>Construir uma relação mais segura consigo</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ATENDIMENTOS -->
+<section class="secao" id="atendimentos" aria-labelledby="h-atend">
+  <div class="wrap">
+    <div class="cabeca">
+      <h2 class="titulo" id="h-atend" data-r>Do que <span class="mt">cuidamos</span> na consulta</h2>
+    </div>
+    <div class="grade grade--3 carrossel" data-carrossel aria-label="Temas atendidos">
+      <article class="cartao" data-r style="--i:0">
+        <h3>Ansiedade que não dá trégua</h3>
+        <span class="etiqueta">Ansiedade</span>
+        <p>O peito aperta, o pensamento corre e o corpo parece pronto para fugir de algo que você nem sabe nomear. Vamos atrás do que alimenta esse estado.</p>
+      </article>
+      <article class="cartao" data-r style="--i:1">
+        <h3>Dores antigas que ainda pedem cuidado</h3>
+        <span class="etiqueta">Passado</span>
+        <p>Uma perda, uma humilhação, uma fase difícil que ficou mal resolvida. Com a regressão, buscamos revisitar essas lembranças com segurança, para que o peso delas diminua.</p>
+      </article>
+      <article class="cartao" data-r style="--i:2">
+        <h3>A voz interna que só critica</h3>
+        <span class="etiqueta">Reprogramação mental</span>
+        <p>Aquela cobrança que nunca acha nada bom o suficiente. Com hipnose e PNL, trabalhamos para trocar esse diálogo por um tom mais justo com você.</p>
+      </article>
+    </div>
+    <div class="pontos" data-pontos aria-label="Escolher tema"></div>
+  </div>
+</section>
+
+<!-- COMO FUNCIONA -->
+<section class="secao secao--branco" aria-labelledby="h-como">
+  <div class="wrap">
+    <div class="cabeca">
+      <h2 class="titulo" id="h-como" data-r>Como são <span class="mt">as consultas</span></h2>
+    </div>
+    <div class="passos" data-passos>
+      <span class="passos-linha" aria-hidden="true"><i></i></span>
+      <ol class="passos-lista">
+      <li class="passo" data-r style="--i:0"><span class="passo-num">01</span><h3>Avaliação</h3><p>Na primeira consulta, você conta o que está vivendo e eu entendo a sua história, o que dispara a ansiedade e o que você espera do processo.</p></li>
+      <li class="passo" data-r style="--i:1"><span class="passo-num">02</span><h3>Plano</h3><p>A partir dessa conversa, defino quais recursos do Método V.E. fazem sentido para você e em que ordem.</p></li>
+      <li class="passo" data-r style="--i:2"><span class="passo-num">03</span><h3>Processo</h3><p>Nas consultas seguintes, aplicamos hipnose, regressão e PNL conforme o plano, sempre no seu ritmo.</p></li>
+      <li class="passo" data-r style="--i:3"><span class="passo-num">04</span><h3>Acompanhamento</h3><p>Entre um encontro e outro, observamos o que mudou no seu dia a dia e ajustamos o caminho quando for preciso.</p></li>
+      </ol>
+    </div>
+    <div class="passos-cta" data-r><a class="btn btn-agendar" data-wa="agendar" href="%%WA_AGENDAR%%" target="_blank" rel="noopener">%%IC_WA%%Quero agendar minha consulta<span class="brilho"></span></a></div>
+  </div>
+</section>
+
+<!-- LOCAL -->
+<section class="secao secao--areia local" id="local" aria-labelledby="h-local">
+  <div class="wrap">
+    <div class="local-texto">
+      <h2 class="titulo" id="h-local" data-r>Atendo no Méier, Rio de Janeiro/RJ, <span class="mt">e também online</span></h2>
+      <p class="local-intro" data-r style="--i:1">O consultório fica na Galeria Oxford, na Rua Dias da Cruz. A sala é reservada e aconchegante, pensada para você se sentir à vontade. Se preferir, as consultas também acontecem online, com o mesmo cuidado.</p>
+      <div class="endereco" data-r style="--i:2">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+        <div>
+          <strong>Consultório presencial</strong>
+          <address>%%ENDERECO%%</address>
+          <a class="link-sub" href="%%MAPA%%" target="_blank" rel="noopener">Ver no mapa</a>
+        </div>
+      </div>
+      <div class="online" data-r style="--i:3">
+        <h3>Consulta online</h3>
+        <ul>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v16"/><path d="M2 21h20"/><circle cx="13" cy="12" r=".8" fill="currentColor"/></svg>Um lugar tranquilo e reservado</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 9a15 15 0 0 1 20 0"/><path d="M5.5 12.5a10 10 0 0 1 13 0"/><path d="M9 16a5 5 0 0 1 6 0"/><circle cx="12" cy="19" r=".9" fill="currentColor"/></svg>Internet estável</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 15v-3a8 8 0 0 1 16 0v3"/><rect x="3" y="14" width="4" height="6" rx="1.5"/><rect x="17" y="14" width="4" height="6" rx="1.5"/></svg>Fones de ouvido</li>
+        </ul>
+        <a class="btn btn-agendar" data-wa="agendar" href="%%WA_AGENDAR%%" target="_blank" rel="noopener">%%IC_WA%%Agendar consulta<span class="brilho"></span></a>
+      </div>
+    </div>
+    <figure class="fotos-local">
+      <div class="f1 varre" data-foto><img src="%%IMG_CONS%%" alt="Sala do consultório com sofá de almofadas, manta de crochê colorida, poltrona e luz amarela suave" width="720" height="964"></div>
+      <figure class="f2" data-foto style="--vd:.35s">
+        <div class="mold varre"><img src="%%IMG_FACH%%" alt="Fachada da Galeria Oxford, na Rua Dias da Cruz, no Méier" width="560" height="750"></div>
+        <figcaption>Entrada da Galeria Oxford, na Rua Dias da Cruz</figcaption>
+      </figure>
+    </figure>
+  </div>
+</section>
+
+<!-- QUEM SOU EU -->
+<section class="secao sobre" id="sobre" aria-labelledby="h-sobre">
+  <div class="wrap">
+    <div class="sobre-texto">
+      <h2 class="titulo" id="h-sobre" data-r>Muito prazer, <span class="mt">eu&nbsp;sou a Bárbara</span></h2>
+      <div class="sobre-bio">
+        <p data-r style="--i:1">Sou hipnoterapeuta clínica e criei o Método V.E., Vibrar Equilibradamente, ligado à reprogramação mental.</p>
+        <p data-r style="--i:2">Com a hipnoterapia, ajudo pessoas a investigar o que está por trás da ansiedade, ressignificar dores do passado e se tratar com mais gentileza.</p>
+        <p data-r style="--i:3">Atendo no Méier, no Rio de Janeiro, e online. Em cada consulta, meu cuidado é oferecer um espaço para você falar sem pressa e com sigilo.</p>
+      </div>
+      <p class="assinatura" data-r style="--i:4">%%NOME%%<span>%%PROFISSAO%%</span></p>
+      <div class="sobre-acoes" data-r style="--i:5">
+        <a class="btn btn-agendar" data-wa="agendar" href="%%WA_AGENDAR%%" target="_blank" rel="noopener">%%IC_WA%%Agendar minha consulta<span class="brilho"></span></a>
+        <a class="btn btn--linha" data-ig href="%%INSTAGRAM%%" target="_blank" rel="noopener">%%IC_IG%%Siga no Instagram</a>
+      </div>
+    </div>
+    <figure class="foto-sobre" data-foto>
+      <div class="mold varre"><img src="%%IMG_SOBRE%%" alt="Bárbara Monteiro sorrindo, com a mão no queixo, no consultório" width="760" height="1018"></div>
+    </figure>
+  </div>
+</section>
+
+<!-- DÚVIDAS -->
+<section class="secao secao--branco" id="duvidas" aria-labelledby="h-duv">
+  <div class="wrap">
+    <div class="cabeca cabeca--centro">
+      <h2 class="titulo" id="h-duv" data-r>O que as pessoas <span class="mt">me perguntam</span></h2>
+    </div>
+    <div class="faq">
+      <details data-r><summary>Vou perder o controle durante a hipnose?<span class="mais" aria-hidden="true"></span></summary><div class="faq-resp"><p>Não. Na hipnose clínica você fica consciente, escuta tudo e pode abrir os olhos ou interromper quando quiser. Ninguém faz você dizer ou fazer algo contra a sua vontade. É uma concentração tranquila, parecida com aquele momento em que a gente se distrai num pensamento e perde a noção do tempo.</p></div></details>
+      <details data-r><summary>A hipnoterapia é reconhecida?<span class="mais" aria-hidden="true"></span></summary><div class="faq-resp"><p>Sim. Desde 2018, a hipnoterapia faz parte da Política Nacional de Práticas Integrativas e Complementares do Ministério da Saúde (Portaria nº 702/2018), que reúne práticas de cuidado oferecidas de forma complementar ao tratamento convencional.</p></div></details>
+      <details data-r><summary>Como funciona a regressão?<span class="mais" aria-hidden="true"></span></summary><div class="faq-resp"><p>Em hipnose, você revisita lembranças ligadas ao que sente hoje, com calma e com a minha condução. A ideia é olhar para elas de outro lugar, para que deixem de pesar tanto no presente.</p></div></details>
+      <details data-r><summary>Posso fazer todo o processo online?<span class="mais" aria-hidden="true"></span></summary><div class="faq-resp"><p>Pode. A consulta online segue a mesma estrutura da presencial. Você só precisa de um lugar tranquilo, onde ninguém interrompa, internet estável e fones de ouvido.</p></div></details>
+      <details data-r><summary>E se o meu caso não estiver entre os temas do site?<span class="mais" aria-hidden="true"></span></summary><div class="faq-resp"><p>Me mande uma mensagem e conte o que está acontecendo. Se a hipnoterapia não for o melhor caminho para você agora, eu digo com sinceridade e indico outro tipo de ajuda.</p></div></details>
+      <details data-r><summary>Quantas consultas são necessárias?<span class="mais" aria-hidden="true"></span></summary><div class="faq-resp"><p>Não existe um número fixo: depende da sua história e dos seus objetivos, e conversamos sobre isso depois da avaliação. A hipnoterapia é complementar e não substitui acompanhamento médico, psiquiátrico ou psicológico. Se você usa medicação, não interrompa sem orientação de quem a prescreveu.</p></div></details>
+    </div>
+    <div class="caixa-duvida faq" data-r>
+      <div><h3>Ficou alguma pergunta sem resposta?</h3><p>Me chame no WhatsApp e eu respondo.</p></div>
+      <a class="btn" data-wa="duvida" href="%%WA_DUVIDA%%" target="_blank" rel="noopener">%%IC_WA%%Tirar dúvida no WhatsApp</a>
+    </div>
+  </div>
+</section>
+
+<!-- CHAMADA FINAL -->
+<section class="secao secao--cafe final" id="final" aria-labelledby="h-final">
+  <div class="wrap">
+    <h2 class="titulo" id="h-final" data-r>O primeiro encontro é para <span class="mt">ouvir você</span></h2>
+    <p data-r style="--i:1">Conte pelo WhatsApp um pouco da sua história. Eu respondo e combinamos o horário da sua avaliação, no Méier ou online.</p>
+    <div class="final-acoes" data-r style="--i:2">
+      <a class="btn btn--sol btn-agendar" data-wa="agendar" href="%%WA_AGENDAR%%" target="_blank" rel="noopener">%%IC_WA%%Quero agendar minha consulta<span class="brilho"></span></a>
+      <a class="redondo" data-ig href="%%INSTAGRAM%%" target="_blank" rel="noopener" aria-label="Instagram de Bárbara Monteiro">%%IC_IG%%</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="rodape">
+  <div class="wrap">
+    <p class="nome">%%NOME%%</p>
+    <p class="prof">%%PROFISSAO%%</p>
+    <a class="link-sub" data-wa="agendar" href="%%WA_AGENDAR%%" target="_blank" rel="noopener">Agende sua consulta de avaliação</a>
+    <address>%%ENDERECO%%. Presencial e online.</address>
+    <div class="redes">
+      <a class="redondo" data-ig href="%%INSTAGRAM%%" target="_blank" rel="noopener" aria-label="Instagram">%%IC_IG%%</a>
+      <a class="redondo" data-wa="agendar" href="%%WA_AGENDAR%%" target="_blank" rel="noopener" aria-label="WhatsApp">%%IC_WA%%</a>
+      <a class="redondo" href="%%GOOGLE%%" target="_blank" rel="noopener" aria-label="%%GOOGLE_LABEL%%"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17.7 6.3A8 8 0 1 0 20 12h-8"/></svg></a>
+    </div>
+    <div class="fio"></div>
+    <small>© <span data-ano>2026</span>, Todos os direitos reservados, <a href="#topo">Voltar ao topo</a></small>
+  </div>
+</footer>
+
+<div class="barra" id="barra" aria-hidden="true">
+  <a class="btn" data-wa="agendar" href="%%WA_AGENDAR%%" target="_blank" rel="noopener" tabindex="-1">%%IC_WA%%Quero agendar minha consulta</a>
+</div>
+<div class="aviso" id="aviso" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  'use strict';
+  var WHATSAPP = '%%WHATS%%';
+  var PRIMEIRO_NOME = '%%PRIMEIRO_NOME%%';
+  var MSG = {
+    agendar: 'Olá, ' + PRIMEIRO_NOME + '! Vim pelo site e gostaria de agendar uma consulta de avaliação.',
+    duvida: 'Olá, ' + PRIMEIRO_NOME + '! Vim pelo site e tenho uma dúvida sobre a hipnoterapia.'
+  };
+  var doc = document.documentElement, body = document.body;
+  var reduz = doc.classList.contains('rm');
+  var celular = matchMedia('(max-width:760px)');
+
+  /* links do WhatsApp */
+  document.querySelectorAll('[data-wa]').forEach(function(a){
+    a.href = 'https://wa.me/' + WHATSAPP + '?text=' + encodeURIComponent(MSG[a.getAttribute('data-wa')] || MSG.agendar);
+  });
+  document.querySelectorAll('[data-ano]').forEach(function(e){ e.textContent = new Date().getFullYear(); });
+
+  /* marca-texto: separa as palavras */
+  document.querySelectorAll('.mt').forEach(function(mt){
+    var palavras = mt.textContent.trim().split(/ +/);
+    var d = mt.getAttribute('data-mt-d') || 0;
+    mt.innerHTML = palavras.map(function(p,i){ return '<span class="mt-p" style="--i:'+i+';--d:'+d+'ms">'+p+'</span>'; }).join(' ');
+  });
+  document.querySelectorAll('.frases .fp').forEach(function(fp){
+    var palavras = fp.textContent.trim().split(/\s+/);
+    fp.outerHTML = palavras.map(function(p,i){ return '<span class="fp" style="--i:'+i+'">'+p+'</span>'; }).join(' ');
+  });
+
+  /* palavra no fim da linha não estende o marca-texto para a direita */
+  function fimDeLinha(){
+    document.querySelectorAll('.mt').forEach(function(mt){
+      var ps = mt.querySelectorAll('.mt-p');
+      ps.forEach(function(p, i){ var n = ps[i + 1]; p.classList.toggle('fim', !n || n.offsetTop > p.offsetTop + 2); });
+    });
+  }
+  fimDeLinha();
+
+  /* títulos: separa as palavras para chegarem uma a uma */
+  document.querySelectorAll('.titulo, .hero h1').forEach(function(t){
+    var n = 0;
+    (function anda(no){
+      Array.prototype.slice.call(no.childNodes).forEach(function(c){
+        if (c.nodeType === 3){
+          var frag = document.createDocumentFragment();
+          c.textContent.split(/( +)/).forEach(function(p){
+            if (!p) return;
+            if (/^ +$/.test(p)) { frag.appendChild(document.createTextNode(p)); return; }
+            var w = document.createElement('span'); w.className = 'w'; w.style.setProperty('--w', n++); w.textContent = p; frag.appendChild(w);
+          });
+          c.parentNode.replaceChild(frag, c);
+        } else if (c.classList && c.classList.contains('mt-p')) { c.classList.add('w'); c.style.setProperty('--w', n++); }
+        else if (c.nodeType === 1) anda(c);
+      });
+    })(t);
+    t.dataset.nw = n; t.classList.add('ww');
+    if (t.dataset.wd) t.style.setProperty('--wd', t.dataset.wd + 'ms');
+  });
+  function marcar(t){
+    var mt = t.querySelector('.mt'); if (!mt) return;
+    setTimeout(function(){ mt.classList.add('on'); }, (+t.dataset.wd || 0) + 260 + (+t.dataset.nw || 0) * 45);
+  }
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(fimDeLinha);
+
+  /* entrada do hero */
+  requestAnimationFrame(function(){ requestAnimationFrame(function(){
+    body.classList.add('pronto');
+    var h1 = document.querySelector('.hero h1'); h1.classList.add('vai'); marcar(h1);
+  }); });
+
+  /* revelações */
+  var io = new IntersectionObserver(function(es){
+    es.forEach(function(e){
+      if (!e.isIntersecting) return;
+      var el = e.target;
+      el.classList.add('in');
+      if (el.classList.contains('ww')) { el.classList.add('vai'); marcar(el); }
+      if (el.matches('.btn-agendar') || el.querySelector('.btn-agendar')) brilhar(el.matches('.btn-agendar') ? el : el.querySelector('.btn-agendar'));
+      io.unobserve(el);
+    });
+  }, { rootMargin: '0px 0px -12% 0px', threshold: 0.12 });
+  document.querySelectorAll('[data-r],[data-foto]').forEach(function(el){ if (!el.closest('[data-carrossel]')) io.observe(el); });
+  var ioC = new IntersectionObserver(function(es){
+    es.forEach(function(e){ if (!e.isIntersecting) return; Array.prototype.forEach.call(e.target.children, function(c){ c.classList.add('in'); }); ioC.unobserve(e.target); });
+  }, { threshold: 0.15 });
+  document.querySelectorAll('[data-carrossel]').forEach(function(c){ ioC.observe(c); });
+
+  /* brilho único nos botões de agendar */
+  function brilhar(btn){ if (!btn || reduz || btn.classList.contains('brilhou')) return; setTimeout(function(){ btn.classList.add('brilhou'); }, 500); }
+  var ioB = new IntersectionObserver(function(es){ es.forEach(function(e){ if (e.isIntersecting){ brilhar(e.target); ioB.unobserve(e.target); } }); }, { threshold: .8 });
+  document.querySelectorAll('.btn-agendar').forEach(function(b){ if (!b.hasAttribute('data-r')) ioB.observe(b); });
+  setTimeout(function(){ brilhar(document.querySelector('.hero .btn-agendar')); }, 900);
+
+  /* onda ao tocar */
+  document.addEventListener('pointerdown', function(ev){
+    var b = ev.target.closest('.btn'); if (!b || reduz) return;
+    var r = b.getBoundingClientRect(), o = document.createElement('span');
+    o.className = 'onda'; o.style.left = (ev.clientX - r.left) + 'px'; o.style.top = (ev.clientY - r.top) + 'px';
+    o.style.setProperty('--s', Math.ceil(Math.max(r.width, r.height) / 5));
+    b.appendChild(o); setTimeout(function(){ o.remove(); }, 650);
+  }, { passive: true });
+
+  /* aviso ao abrir WhatsApp ou Instagram */
+  var aviso = document.getElementById('aviso'), tAviso;
+  function avisar(t){ aviso.textContent = t; aviso.classList.add('ve'); clearTimeout(tAviso); tAviso = setTimeout(function(){ aviso.classList.remove('ve'); }, 2600); }
+  document.addEventListener('click', function(ev){
+    var a = ev.target.closest('a'); if (!a) return;
+    if (a.hasAttribute('data-wa')) avisar('Abrindo o WhatsApp de ' + PRIMEIRO_NOME + '…');
+    else if (a.hasAttribute('data-ig')) avisar('Abrindo o Instagram de ' + PRIMEIRO_NOME + '…');
+  });
+
+  /* menu do celular */
+  var hamb = document.querySelector('.hamb'), painel = document.getElementById('painel');
+  function menu(abrir){
+    body.classList.toggle('menu-aberto', abrir);
+    document.getElementById('conteudo').inert = abrir; document.querySelector('.rodape').inert = abrir; document.querySelector('.marca').inert = abrir;
+    if (abrir) setTimeout(function(){ painel.querySelector('a').focus({ preventScroll: true }); }, 60);
+    hamb.setAttribute('aria-expanded', abrir); hamb.setAttribute('aria-label', abrir ? 'Fechar menu' : 'Abrir menu');
+    atualizaBarra();
+  }
+  hamb.addEventListener('click', function(){
+    menu(!body.classList.contains('menu-aberto'));
+    cab.classList.remove('some');
+  });
+  painel.addEventListener('click', function(ev){
+    var a = ev.target.closest('a'); if (!a) return;
+    var alvo = a.getAttribute('href').charAt(0) === '#' ? document.querySelector(a.getAttribute('href')) : null;
+    if (!alvo || reduz) { menu(false); return; }
+    ev.preventDefault();
+    a.classList.add('toque');
+    setTimeout(function(){
+      menu(false);
+      alvo.scrollIntoView({ behavior: 'smooth' });
+      setTimeout(function(){ a.classList.remove('toque'); }, 500);
+    }, 260);
+  });
+  document.addEventListener('keydown', function(ev){
+    if (!body.classList.contains('menu-aberto')) return;
+    if (ev.key === 'Escape') { menu(false); hamb.focus(); return; }
+    if (ev.key !== 'Tab') return;
+    var f = [hamb].concat(Array.prototype.slice.call(painel.querySelectorAll('a'))), i = f.indexOf(document.activeElement);
+    ev.preventDefault();
+    f[(i + (ev.shiftKey ? -1 : 1) + f.length) % f.length].focus();
+  });
+
+  /* menu marca a seção na tela */
+  var links = document.querySelectorAll('.menu a, .painel nav a');
+  var ioS = new IntersectionObserver(function(es){
+    es.forEach(function(e){
+      if (!e.isIntersecting) return;
+      links.forEach(function(l){ l.classList.toggle('ativo', l.getAttribute('href') === '#' + e.target.id); });
+    });
+  }, { rootMargin: '-45% 0px -50% 0px' });
+  ['metodo','atendimentos','local','sobre','duvidas'].forEach(function(id){ var s = document.getElementById(id); if (s) ioS.observe(s); });
+  var ioTopo = new IntersectionObserver(function(es){ es.forEach(function(e){ if (e.isIntersecting) links.forEach(function(l){ l.classList.remove('ativo'); }); }); }, { rootMargin: '-45% 0px -50% 0px' });
+  ioTopo.observe(document.getElementById('topo'));
+
+  /* cabeçalho, leitura, barra fixa e rolagem */
+  var cab = document.getElementById('cab'), leitura = cab.querySelector('.leitura');
+  var barra = document.getElementById('barra'), hero = document.getElementById('topo'), final = document.getElementById('final');
+  var heroImg = document.querySelector('.hero-foto img');
+  var ultimoY = window.scrollY, finalVisivel = false, barraJaApareceu = false, agendado = false;
+  new IntersectionObserver(function(es){ finalVisivel = es[0].isIntersecting; atualizaBarra(); }, { threshold: .15 }).observe(final);
+  function atualizaBarra(){
+    var passouHero = hero.getBoundingClientRect().bottom < 40;
+    var ve = celular.matches && passouHero && !finalVisivel && !body.classList.contains('menu-aberto');
+    barra.classList.toggle('ve', ve); body.classList.toggle('barra-ativa', ve);
+    if (ve && !barraJaApareceu && !reduz){ barraJaApareceu = true; barra.classList.add('sinal'); setTimeout(function(){ barra.classList.remove('sinal'); }, 1800); }
+  }
+  function rolagem(){
+    agendado = false;
+    var y = window.scrollY, max = doc.scrollHeight - innerHeight;
+    cab.classList.toggle('rolou', y > 12);
+    if (celular.matches && !body.classList.contains('menu-aberto')){
+      if (y > ultimoY + 6 && y > 140) cab.classList.add('some');
+      else if (y < ultimoY - 6) cab.classList.remove('some');
+    } else cab.classList.remove('some');
+    ultimoY = y;
+    leitura.style.transform = 'scaleX(' + (max > 0 ? Math.min(1, y / max) : 0) + ')';
+    atualizaBarra();
+    if (!reduz){
+      if (celular.matches && y < innerHeight * 1.4) heroImg.style.translate = '0 ' + (y * 0.07).toFixed(1) + 'px';
+      linhaDoTempo();
+      if (celular.matches) { frasesNoCentro(); paralaxe(); }
+    }
+  }
+  addEventListener('scroll', function(){ if (!agendado){ agendado = true; requestAnimationFrame(rolagem); } }, { passive: true });
+  addEventListener('resize', function(){ fimDeLinha(); rolagem(); carrosseis.forEach(function(c){ c(); }); });
+
+  /* linha do tempo do "Como funciona" */
+  var passos = document.querySelector('[data-passos]'), linha = passos.querySelector('.passos-linha i'), itens = passos.querySelectorAll('.passo');
+  function linhaDoTempo(){
+    var r = passos.getBoundingClientRect(), alvo = innerHeight * 0.62;
+    var p = Math.max(0, Math.min(1, (alvo - r.top) / r.height));
+    linha.style.transform = celular.matches ? 'scaleY(' + p + ')' : 'scaleX(' + (r.top < innerHeight * .7 ? 1 : 0) + ')';
+    if (!celular.matches) { linha.style.transition = 'transform 1.4s var(--ease)'; }
+    else linha.style.transition = 'none';
+    itens.forEach(function(it, i){
+      var n = it.querySelector('.passo-num').getBoundingClientRect();
+      var chegou = celular.matches ? (n.top + n.height / 2 < alvo) : (r.top < innerHeight * .7);
+      if (chegou && !it.classList.contains('chegou')) {
+        if (celular.matches) it.classList.add('chegou');
+        else setTimeout(function(){ it.classList.add('chegou'); }, 250 + i * 320);
+      }
+    });
+  }
+  if (reduz) itens.forEach(function(it){ it.classList.add('chegou'); }), linha.style.transform = 'none';
+
+  /* fotos deslizam de leve dentro da moldura ao rolar (celular) */
+  var fotosPar = document.querySelectorAll('[data-foto] img');
+  function paralaxe(){
+    fotosPar.forEach(function(img){
+      var r = img.parentNode.getBoundingClientRect();
+      if (r.bottom < 0 || r.top > innerHeight) return;
+      var d = (r.top + r.height / 2 - innerHeight / 2) / innerHeight;
+      img.style.translate = '0 ' + Math.max(-10, Math.min(10, d * -18)).toFixed(1) + 'px';
+    });
+  }
+
+  /* frase no meio da tela ganha marca-texto (celular) */
+  var frases = document.querySelectorAll('.frases li');
+  function frasesNoCentro(){
+    var c = innerHeight / 2, melhor = null, dist = 1e9;
+    frases.forEach(function(f){ var r = f.getBoundingClientRect(); var d = Math.abs(r.top + r.height / 2 - c); if (d < dist) { dist = d; melhor = f; } });
+    frases.forEach(function(f){ f.classList.toggle('marcada', f === melhor && dist < innerHeight * .28); });
+  }
+
+  /* carrosséis (celular) */
+  var carrosseis = [];
+  document.querySelectorAll('[data-carrossel]').forEach(function(car){
+    var cards = Array.prototype.slice.call(car.children), pontos = car.parentNode.querySelector('[data-pontos]'), atual = -1;
+    cards.forEach(function(c, i){
+      var b = document.createElement('button'); b.type = 'button'; b.innerHTML = '<i></i>';
+      b.setAttribute('aria-label', 'Ver cartão ' + (i + 1) + ' de ' + cards.length);
+      b.addEventListener('click', function(){ car.scrollTo({ left: c.offsetLeft - (car.clientWidth - c.offsetWidth) / 2, behavior: reduz ? 'auto' : 'smooth' }); });
+      pontos.appendChild(b);
+    });
+    var bts = pontos.querySelectorAll('button');
+    function ajusta(){
+      if (!celular.matches){ car.style.height = ''; cards.forEach(function(c){ c.style.removeProperty('--k'); c.style.removeProperty('--o'); }); return; }
+      var meio = car.scrollLeft + car.clientWidth / 2, melhor = 0, dm = 1e9;
+      cards.forEach(function(c, i){
+        var cc = c.offsetLeft + c.offsetWidth / 2, d = Math.abs(cc - meio), t = Math.min(1, d / c.offsetWidth);
+        if (d < dm) { dm = d; melhor = i; }
+        if (!reduz){ c.style.setProperty('--k', (1 - t * 0.06).toFixed(3)); c.style.setProperty('--o', (1 - t * 0.35).toFixed(3)); }
+      });
+      if (melhor !== atual){
+        atual = melhor;
+        bts.forEach(function(b, i){ b.setAttribute('aria-current', i === melhor ? 'true' : 'false'); });
+        car.style.height = (cards[melhor].offsetHeight + 30) + 'px';
+        if (!reduz && car.dataset.visto){
+          var et = cards[melhor].querySelector('.etiqueta'), ic = cards[melhor].querySelector('.ic-cartao');
+          if (et){ et.classList.remove('chega'); void et.offsetWidth; et.classList.add('chega'); }
+          if (ic){ ic.classList.remove('gira'); void ic.offsetWidth; ic.classList.add('gira'); }
+        }
+        car.dataset.visto = '1';
+      }
+    }
+    var ag = false;
+    car.addEventListener('scroll', function(){ if (!ag){ ag = true; requestAnimationFrame(function(){ ag = false; ajusta(); }); } }, { passive: true });
+    carrosseis.push(function(){ atual = -1; ajusta(); });
+    ajusta();
+  });
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(function(){ carrosseis.forEach(function(c){ c(); }); });
+  addEventListener('load', function(){ carrosseis.forEach(function(c){ c(); }); });
+  rolagem();
+})();
+</script>
+</body>
+</html>
